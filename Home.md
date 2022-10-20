@@ -1,6 +1,6 @@
 # Project OpenSee🐳
 
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fcodestates-beb%2FBEB-06-FIRST-03&count_bg=%232372CC&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=VISIT&edge_flat=false)](https://hits.seeyoufarm.com)</br>
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fcodestates-beb%2FBEB-06-FIRST-03&count_bg=%232372CC&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=VISIT&edge_flat=false)](https://github.com/codestates-beb/BEB-06-FIRST-03/)</br>
 
 ### 👋introduce
 &nbsp;&nbsp;&nbsp; 코드스테이츠 BEB 6기 3조입니다!<br/>
