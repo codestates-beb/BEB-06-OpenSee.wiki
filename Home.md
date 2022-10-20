@@ -74,10 +74,10 @@
 ### 📞API Docs.
 |function|method|input|output
 |---|---|---|---|
-Search(address) | GET | query(?address="") |data{tokenId, tokenURI}|
-Search(TokenId) | GET | query(?tokenId="") |data{tokenURI}|
+Search(address) | GET | query(?address="") |{data: [{tokenId, tokenURI}] }|
+Search(TokenId) | GET | query(?tokenId="") |{data: {tokenURI} }|
 Transfer | POST |data:{to,from,tokenId}|{message:"OK"}|
-Mint | POST | data:{name, description, image, attributes}|{message:"OK", data{tokenId}}|
+Mint | POST | data:{name, description, image, attributes}|{message:"OK", data: tokenId}|
 Burn | DELETE | data:{address, tokenId}|{message:"OK"}|
 
 <br/>
