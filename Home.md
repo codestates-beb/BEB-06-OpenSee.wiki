@@ -55,13 +55,11 @@
     - NFT필터링 기능
     - 거래페이지
     - 민팅페이지
-    - emptyPage
+    - emptyPage(errpage)
   - Server
+    - search 기능
     - tranferFrom 기능
     - Mint 기능
-    - BalanceOf 기능
-    - ownerOf 기능
-    - tokenURI(read) 기능
     - 올바르지 않은 경로로 접근시 err send
 - Recommended
   - 클라이언트에 웹지갑(메타마스크)을 연결하여 address 받아오기
