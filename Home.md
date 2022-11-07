@@ -17,8 +17,8 @@
 <br/>
 
 ### 📝&nbsp;Roles
-||||
-|---|---|---|
+||Role|Github|
+|---|:---:|:---:|
 **이민욱** | 프론트엔드(팀장) | https://github.com/yiminwook 
 **조은석** |프론트엔드 |https://github.com/noncontact
 **한은진** |백엔드&스마트컨트랙트 | https://github.com/eunjh3
